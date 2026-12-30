@@ -87,3 +87,7 @@ The server listens by default to port 4766, the option "--wavelet" asks for wave
 
 Just download from crates.io. The qualityloader target relies on libzmq (and libsodium) which are provided by
 the witzmq feature. To get the whole compiled , use cargo build --release --features="withzmq
+
+This checkout uses the [jianshu93 HNSW fork](https://github.com/jianshu93/hnswlib-rs)
+at the revision specified in `Cargo.toml`. Applications that also use HNSW
+directly should use the same source and revision so the HNSW types are shared.
